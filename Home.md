@@ -21,7 +21,7 @@ exeファイルの隣に作業ファイルなどを出力するため、ProgramF
 
 ### 初回実行時の警告について
 デジタル署名に関する設定を行っていないので、ソフトの初回起動時に下のような警告画面が表示されます。  
-![image](https://github.com/kuramiya/MojiCollaTool/assets/1903142/bd340d83-f865-4bfb-bf2c-a7aa209a6b1d)
+![image](https://github.com/kuramiya/MojiCollaTool/assets/1903142/bd340d83-f865-4bfb-bf2c-a7aa209a6b1d)  
 詳細情報→実行で実行可能です。2回目以降は表示されなくなります。  
 バイナリが不安である場合は実行しないでください。
 いずれは署名などを設定したいと思います。
