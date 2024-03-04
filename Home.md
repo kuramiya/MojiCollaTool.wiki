@@ -8,7 +8,7 @@
 
 ## 実行環境について
 Windows10/11 64bit環境にて動作を確認しています。  
-実行には.NET 6.0のランタイム（.NET Desktop Runtime）が必要になります。
+実行には.NET 6.0のランタイム（.NET Desktop Runtime）が必要になります。  
 [.NET 6.0 のダウンロード](https://dotnet.microsoft.com/ja-jp/download/dotnet/6.0)
 
 ## ダウンロードについて
