@@ -2,11 +2,17 @@
 ![image](https://github.com/kuramiya/MojiCollaTool/assets/1903142/7280d94c-9a95-49e2-8cbe-80615851751f)
 
 ## どういうソフト？
-画像に装飾された文字を追加する文字コラージュ、通称文字コラのためソフトです。
+画像に装飾された文字を追加する文字コラージュ、通称文字コラのためソフトです。  
+偉大なる先人のツール、moji buildを少し真似て作成しています。  
+[moji build](https://archive.md/2015.02.04-215832/http://www.geocities.jp/moji564/)
 
 ## 実行環境について
 Windows10/11 64bit環境にて動作を確認しています。  
 実行には.NET 6.0のランタイムが必要になります。
+
+## ダウンロードについて
+ソフトのダウンロードはReleasesからお願いします。  
+[最新版](https://github.com/kuramiya/MojiCollaTool/releases/latest)
 
 ## インストール方法について
 zipファイルを解答して、適当なところに配置してください。  
