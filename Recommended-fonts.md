@@ -10,4 +10,13 @@ https://eng.m.fontke.com/font/10321594/
 ![image](https://github.com/kuramiya/MojiCollaTool/assets/1903142/fc260e63-5201-47c1-82da-cc5b12572fd6)  
 https://tanukifont.com/tanuki-permanent-marker/
 
+## 確認中。。。
+- ラノベPOP
+- りいポップ角
+- 源界明朝
+- ほにゃ字
+- レゲエ
+- ふみゴシック
+- 創英角ポップ体
+
 
